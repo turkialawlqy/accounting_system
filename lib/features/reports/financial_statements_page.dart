@@ -186,7 +186,7 @@ class _FinancialStatementsPageState extends State<FinancialStatementsPage> with 
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 8.0),
       child: Row(
-        mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Text(title, style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold, color: color)),
           Text('${fmt.format(amount)} ﷼', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: color)),
