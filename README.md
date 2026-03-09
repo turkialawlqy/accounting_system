@@ -36,7 +36,7 @@
 
 1. قم بتحميل المشروع:
    ```bash
-   git clone https://github.com/your-username/accounting_system.git
+   git clone https://github.com/turkialawlqy/accounting_system.git
    ```
 2. انتقل إلى مجلد المشروع:
    ```bash
